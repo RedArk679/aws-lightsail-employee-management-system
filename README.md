@@ -26,9 +26,7 @@ This portfolio project describes the architecture, deployment model, authenticat
 
 The diagram below is a logical representation of the supplied staging architecture. It deliberately omits the actual public IP, domain, server name, OAuth callback URL, database name, and account identifiers.
 
-![Sanitised AWS Lightsail architecture](architecture/lightsail-architecture.png)
-
-The editable Mermaid version is maintained in [architecture/architecture.md](architecture/architecture.md).
+Open [the architecture document](architecture/architecture.md) to view the rendered Mermaid architecture diagram and editable flowcharts.
 
 ## Repository map
 
